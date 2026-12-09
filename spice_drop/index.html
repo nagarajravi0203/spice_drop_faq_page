@@ -1,0 +1,1925 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Spice Drop FAQ & Video Learning Portal | Natural Spice Extracts
+    </title>
+    <meta
+      name="description"
+      content="Everything you want to know about Spice Drop natural spice extracts: what they are, how to use them (Squeeze, Drop, Stir), where to use them, and videos to learn more."
+    />
+    <meta name="theme-color" content="#E8641B" />
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="https://s3.ap-south-1.amazonaws.com/pradeep.ai-dev/company_logo/spice_drop.jpg"
+    />
+    <style>
+      :root {
+        --or: #e8641b;
+        --or2: #c24e0e;
+        --cream: #fff6e8;
+        --cream2: #fbebd2;
+        --brown: #4a2c17;
+        --brown2: #7a5538;
+        --green: #3f6b3a;
+        --green2: #dde8d3;
+        --ink: #2b1a0e;
+        --r: 22px;
+        --sh: 0 14px 40px rgba(74, 44, 23, 0.14);
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+      }
+      body {
+        font-family: var(--sans);
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.65;
+        overflow-x: hidden;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        line-height: 1.15;
+        color: var(--brown);
+      }
+      .wrap {
+        width: min(1180px, 92%);
+        margin: auto;
+      }
+      .sec {
+        padding: 84px 0;
+        position: relative;
+      }
+      .eyebrow {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--or2);
+        margin-bottom: 12px;
+      }
+      .sec-h {
+        max-width: 640px;
+        margin-bottom: 42px;
+      }
+      .sec-h h2 {
+        font-size: clamp(1.9rem, 4vw, 2.8rem);
+      }
+      .sec-h p {
+        color: var(--brown2);
+        margin-top: 12px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 26px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        border: 2px solid var(--or);
+        cursor: pointer;
+        font-family: inherit;
+        transition:
+          transform 0.25s,
+          box-shadow 0.25s,
+          background 0.25s,
+          color 0.25s;
+      }
+      .btn.p {
+        background: var(--or);
+        color: #fff;
+        box-shadow: 0 8px 20px rgba(232, 100, 27, 0.3);
+      }
+      .btn.p:hover {
+        background: var(--or2);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(232, 100, 27, 0.4);
+      }
+      .btn.o {
+        background: transparent;
+        color: var(--or2);
+      }
+      .btn.o:hover {
+        background: var(--or);
+        color: #fff;
+        transform: translateY(-3px);
+      }
+      .btn.w {
+        background: #fff;
+        border-color: #fff;
+        color: var(--or2);
+      }
+      .btn.w:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(0, 0, 0, 0.25);
+      }
+      .btn.ow {
+        border-color: #fff;
+        color: #fff;
+      }
+      .btn.ow:hover {
+        background: #fff;
+        color: var(--or2);
+        transform: translateY(-3px);
+      }
+      :focus-visible {
+        outline: 3px solid var(--green);
+        outline-offset: 3px;
+        border-radius: 8px;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255, 246, 232, 0.85);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(74, 44, 23, 0.08);
+        transition: box-shadow 0.3s;
+      }
+      header.sc {
+        box-shadow: 0 6px 24px rgba(74, 44, 23, 0.1);
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 76px;
+        gap: 20px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        color: var(--brown);
+      }
+      .logo img {
+        height: 52px;
+        width: auto;
+        max-width: none;
+        flex: none;
+        object-fit: contain;
+        border-radius: 8px;
+      }
+      .wm {
+        font-family: var(--serif);
+        font-weight: 700;
+        font-size: 1.3rem;
+      }
+      .links {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+      }
+      .links a.l {
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: var(--brown2);
+        position: relative;
+        padding: 4px 0;
+      }
+      .links a.l:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        height: 2px;
+        width: 0;
+        background: var(--or);
+        transition: width 0.3s;
+      }
+      .links a.l:hover,
+      .links a.l.on {
+        color: var(--or2);
+      }
+      .links a.l:hover:after,
+      .links a.l.on:after {
+        width: 100%;
+      }
+      .burger {
+        display: none;
+        background: none;
+        border: 0;
+        width: 44px;
+        height: 44px;
+        cursor: pointer;
+        color: var(--brown);
+      }
+      .burger span {
+        display: block;
+        height: 2px;
+        background: currentColor;
+        margin: 6px 10px;
+        transition:
+          transform 0.3s,
+          opacity 0.3s;
+      }
+      .burger[aria-expanded="true"] span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+      }
+      .burger[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+      }
+      .burger[aria-expanded="true"] span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+      }
+      .hero {
+        padding: 70px 0 90px;
+        background:
+          radial-gradient(900px 500px at 85% 10%, #ffd9b0 0, transparent 60%),
+          radial-gradient(
+            700px 500px at 0 100%,
+            var(--green2) 0,
+            transparent 60%
+          ),
+          var(--cream);
+        overflow: hidden;
+        position: relative;
+      }
+      .hero .wrap {
+        display: grid;
+        grid-template-columns: 1.05fr 1fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .hero h1 {
+        font-size: clamp(2.4rem, 5.4vw, 4.1rem);
+        letter-spacing: -0.02em;
+      }
+      .hero h1 em {
+        color: var(--or);
+        font-style: italic;
+        background: linear-gradient(
+          90deg,
+          var(--or2),
+          var(--or),
+          #f5a870,
+          var(--or2)
+        );
+        background-size: 300% 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: sheen 6s linear infinite;
+      }
+      @keyframes sheen {
+        to {
+          background-position: 300% 0;
+        }
+      }
+      .hero p.lead {
+        font-size: 1.12rem;
+        color: var(--brown2);
+        margin: 20px 0 32px;
+        max-width: 520px;
+      }
+      .cta {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .pills {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 34px;
+      }
+      .pills span {
+        background: #fff;
+        border: 1px solid var(--cream2);
+        padding: 7px 14px;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--green);
+      }
+      .leaf {
+        position: absolute;
+        pointer-events: none;
+        opacity: 0.55;
+        animation: fl 9s ease-in-out infinite;
+      }
+      @keyframes fl {
+        0%,
+        100% {
+          transform: translateY(0) rotate(0);
+        }
+        50% {
+          transform: translateY(-18px) rotate(8deg);
+        }
+      }
+      .blob {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(50px);
+        opacity: 0.35;
+        animation: drift 16s ease-in-out infinite;
+        pointer-events: none;
+      }
+      @keyframes drift {
+        50% {
+          transform: translate(40px, 30px) scale(1.15);
+        }
+      }
+      /* video player: real YouTube thumbnail <-> inline iframe */
+      .pl {
+        position: relative;
+        aspect-ratio: 16/9;
+        overflow: hidden;
+        background: #d9d6d1;
+        cursor: pointer;
+        isolation: isolate;
+      }
+      .pl:not(.playing):not(.ld):before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        background: linear-gradient(
+          100deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.45) 50%,
+          transparent 70%
+        );
+        background-size: 220% 100%;
+        animation: shim 1.4s linear infinite;
+      }
+      @keyframes shim {
+        from {
+          background-position: 120% 0;
+        }
+        to {
+          background-position: -120% 0;
+        }
+      }
+      .pl.ph {
+        cursor: default;
+        background: #dad6cf;
+      }
+      .pl.ph:after {
+        display: none;
+      }
+      .pl.ph:before {
+        display: none;
+      }
+      .pl.ph .tag {
+        background: rgba(60, 55, 50, 0.7);
+      }
+      .phT {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        text-align: center;
+        color: #5b564f;
+        font-family: var(--serif);
+        font-weight: 700;
+        font-size: 1.2rem;
+        line-height: 1.25;
+      }
+      .pl > img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transition:
+          opacity 0.6s ease,
+          transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      .pl.ld > img {
+        opacity: 1;
+        animation: kb 14s ease-in-out infinite alternate;
+      }
+      @keyframes kb {
+        from {
+          transform: scale(1.02) translate(0, 0);
+        }
+        to {
+          transform: scale(1.12) translate(-2%, -1.5%);
+        }
+      }
+      .pl:hover > img {
+        animation-play-state: paused;
+        transform: scale(1.14);
+      }
+      .pl:after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(43, 26, 14, 0) 45%,
+          rgba(43, 26, 14, 0.72)
+        );
+        pointer-events: none;
+        z-index: 1;
+      }
+      .pl .glare {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        pointer-events: none;
+        background: linear-gradient(
+          115deg,
+          transparent 35%,
+          rgba(255, 255, 255, 0.28) 50%,
+          transparent 65%
+        );
+        transform: translateX(-120%);
+        transition: transform 0.9s ease;
+      }
+      .pl:hover .glare {
+        transform: translateX(120%);
+      }
+      .pl .tag {
+        position: absolute;
+        z-index: 2;
+        top: 12px;
+        left: 12px;
+        background: rgba(43, 26, 14, 0.62);
+        backdrop-filter: blur(6px);
+        color: #fff;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+      }
+      .pl .pb {
+        position: absolute;
+        z-index: 2;
+        top: 50%;
+        left: 50%;
+        width: 64px;
+        height: 64px;
+        margin: -32px 0 0 -32px;
+        border-radius: 50%;
+        background: rgba(20, 12, 6, 0.45);
+        backdrop-filter: blur(3px);
+        border: 2px solid rgba(255, 255, 255, 0.85);
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+        transition:
+          transform 0.3s,
+          background 0.3s;
+      }
+      .pl:hover .pb {
+        background: rgba(232, 100, 27, 0.9);
+        transform: scale(1.12);
+      }
+      .pl .pb:before {
+        content: "";
+        position: absolute;
+        inset: -2px;
+        border-radius: 50%;
+        border: 2px solid rgba(255, 255, 255, 0.75);
+        animation: ring 2.4s infinite;
+      }
+      @keyframes ring {
+        from {
+          transform: scale(1);
+          opacity: 0.9;
+        }
+        to {
+          transform: scale(1.7);
+          opacity: 0;
+        }
+      }
+      .pl .pb svg {
+        width: 22px;
+        margin-left: 4px;
+        fill: #fff;
+      }
+      .pl .cap2 {
+        position: absolute;
+        z-index: 2;
+        left: 16px;
+        right: 16px;
+        bottom: 14px;
+        color: #fff;
+        font-family: var(--serif);
+        font-weight: 700;
+        font-size: 1.02rem;
+        line-height: 1.25;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        transition: transform 0.4s;
+      }
+      .pl:hover .cap2 {
+        transform: translateY(-4px);
+      }
+      .vid {
+        border-radius: 28px;
+        box-shadow: var(--sh);
+        transition: transform 0.4s;
+      }
+      .vid:hover {
+        transform: translateY(-6px);
+      }
+      .vid.playing:hover {
+        transform: none;
+      }
+      .vid .pb {
+        width: 92px;
+        height: 92px;
+        margin: -46px 0 0 -46px;
+      }
+      .vid .pb svg {
+        width: 34px;
+        margin-left: 6px;
+      }
+      .vid .cap2 {
+        font-size: 1.35rem;
+      }
+      .pl.playing {
+        cursor: default;
+        background: #000;
+      }
+      .pl.playing:after {
+        display: none;
+      }
+      .pl iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        z-index: 1;
+      }
+      .xb {
+        position: absolute;
+        z-index: 3;
+        top: 10px;
+        right: 10px;
+        border: 0;
+        background: rgba(43, 26, 14, 0.85);
+        color: #fff;
+        font: 700 0.8rem var(--sans);
+        padding: 7px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        transition: background 0.25s;
+      }
+      .xb:hover {
+        background: var(--or);
+      }
+      .fb {
+        position: absolute;
+        z-index: 2;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        background: #fff;
+        color: var(--brown);
+        border-radius: 12px;
+        padding: 10px 14px;
+        font-size: 0.85rem;
+      }
+      .fb a {
+        color: var(--or2);
+        font-weight: 700;
+        text-decoration: underline;
+      }
+      .cats {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 18px;
+      }
+      .cat {
+        background: #fff;
+        border: 2px solid transparent;
+        border-radius: var(--r);
+        padding: 26px 20px;
+        text-align: left;
+        cursor: pointer;
+        font-family: inherit;
+        color: inherit;
+        box-shadow: 0 6px 20px rgba(74, 44, 23, 0.07);
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s,
+          border-color 0.3s,
+          opacity 0.8s;
+        position: relative;
+      }
+      .cat:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--sh);
+      }
+      .cat[aria-selected="true"] {
+        border-color: var(--or);
+        background: linear-gradient(#fff, #fff1e2);
+      }
+      .cat .ic {
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        margin-bottom: 16px;
+        background: var(--cream2);
+        transition: transform 0.4s;
+      }
+      .cat:hover .ic {
+        transform: rotate(-8deg) scale(1.08);
+      }
+      .cat svg {
+        width: 30px;
+        height: 30px;
+        stroke: var(--or2);
+        fill: none;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .cat:nth-child(even) .ic {
+        background: var(--green2);
+      }
+      .cat:nth-child(even) svg {
+        stroke: var(--green);
+      }
+      .cat h3 {
+        font-size: 1.08rem;
+        margin-bottom: 6px;
+      }
+      .cat p {
+        font-size: 0.86rem;
+        color: var(--brown2);
+        line-height: 1.5;
+      }
+      .cat .n {
+        position: absolute;
+        top: 16px;
+        right: 18px;
+        font-family: var(--serif);
+        font-size: 1.5rem;
+        color: var(--cream2);
+        font-weight: 700;
+      }
+      .faq {
+        background: linear-gradient(180deg, var(--cream), var(--cream2));
+      }
+      .panel {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        background: #fff;
+        border-radius: 30px;
+        box-shadow: var(--sh);
+        overflow: hidden;
+        min-height: 440px;
+      }
+      .panel .tx {
+        padding: 44px;
+      }
+      .panel .tx h3 {
+        font-size: clamp(1.5rem, 3vw, 2.1rem);
+        margin-bottom: 16px;
+      }
+      .panel .tx p {
+        color: #5a3f2a;
+        margin-bottom: 14px;
+      }
+      .panel ul {
+        list-style: none;
+        margin: 6px 0 20px;
+      }
+      .panel li {
+        padding-left: 28px;
+        position: relative;
+        margin-bottom: 8px;
+        color: #5a3f2a;
+      }
+      .panel li:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.5em;
+        width: 14px;
+        height: 14px;
+        border-radius: 50% 0 50% 50%;
+        background: var(--green);
+        transform: rotate(-45deg);
+      }
+      .note {
+        font-size: 0.82rem;
+        color: var(--brown2);
+        background: var(--cream);
+        border-left: 3px solid var(--or);
+        padding: 8px 12px;
+        border-radius: 0 10px 10px 0;
+        margin-bottom: 20px;
+      }
+      .panel .acts {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .panel .vis {
+        background: linear-gradient(150deg, var(--green2), #f6ddba);
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+      }
+      .rel h4 {
+        font-size: 0.78rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--brown2);
+        margin-bottom: 10px;
+      }
+      .rl {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        border: 0;
+        text-align: left;
+        font-family: inherit;
+        color: inherit;
+        cursor: pointer;
+        background: #fff;
+        padding: 10px 14px;
+        border-radius: 14px;
+        margin-bottom: 8px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition:
+          transform 0.25s,
+          box-shadow 0.25s;
+      }
+      .rl:hover {
+        transform: translateX(6px);
+        box-shadow: 0 8px 18px rgba(74, 44, 23, 0.12);
+      }
+      .rl i {
+        flex: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: var(--or);
+        display: grid;
+        place-items: center;
+      }
+      .rl i:after {
+        content: "";
+        border-left: 9px solid #fff;
+        border-top: 6px solid transparent;
+        border-bottom: 6px solid transparent;
+        margin-left: 2px;
+      }
+      .panel.swap {
+        animation: swap 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      @keyframes swap {
+        from {
+          opacity: 0;
+          transform: translateY(18px) scale(0.985);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .gal {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .vc {
+        background: #fff;
+        border-radius: var(--r);
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(74, 44, 23, 0.08);
+        transition:
+          transform 0.35s,
+          box-shadow 0.35s,
+          opacity 0.8s;
+        display: flex;
+        flex-direction: column;
+      }
+      .vc:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 22px 44px rgba(232, 100, 27, 0.22);
+      }
+      .vc .bd {
+        padding: 18px 20px 22px;
+      }
+      .vc h3 {
+        font-size: 1.08rem;
+        margin-bottom: 6px;
+      }
+      .vc p {
+        font-size: 0.88rem;
+        color: var(--brown2);
+      }
+      .more {
+        text-align: center;
+        margin-top: 44px;
+      }
+      .steps {
+        background: var(--brown);
+        color: #fff;
+        overflow: hidden;
+      }
+      .steps h2 {
+        color: #fff;
+      }
+      .steps .sec-h p {
+        color: #e8cdb0;
+      }
+      .steps .eyebrow {
+        color: #f5a870;
+      }
+      .st {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+      }
+      .s {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 28px;
+        padding: 30px 26px;
+        text-align: center;
+        position: relative;
+        transition:
+          transform 0.35s,
+          background 0.35s,
+          opacity 0.8s;
+      }
+      .s:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .s .no {
+        position: absolute;
+        top: 16px;
+        left: 20px;
+        font-family: var(--serif);
+        font-size: 2rem;
+        color: rgba(255, 255, 255, 0.18);
+      }
+      .s svg {
+        width: 150px;
+        height: 170px;
+        margin: 0 auto 10px;
+      }
+      .s .step-photo {
+        width: 150px;
+        height: 170px;
+        object-fit: cover;
+        margin: 0 auto 10px;
+        border-radius: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      }
+      .s h3 {
+        color: #fff;
+        letter-spacing: 0.2em;
+        font-size: 1.25rem;
+        margin-bottom: 8px;
+      }
+      .s h3 b {
+        color: #f5a870;
+      }
+      .s p {
+        color: #e8cdb0;
+        font-size: 0.92rem;
+      }
+      .dr {
+        animation: dr 2.4s ease-in infinite;
+      }
+      .dr2 {
+        animation: dr 2.4s ease-in 1.2s infinite;
+      }
+      @keyframes dr {
+        0% {
+          transform: translateY(-14px);
+          opacity: 0;
+        }
+        20% {
+          opacity: 1;
+        }
+        80% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(46px);
+          opacity: 0;
+        }
+      }
+      .sq {
+        animation: sq 2.4s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center bottom;
+      }
+      @keyframes sq {
+        0%,
+        100% {
+          transform: scaleY(1);
+        }
+        40% {
+          transform: scaleY(0.82);
+        }
+      }
+      .sp {
+        animation: sp 2.4s linear infinite;
+        transform-origin: 75px 100px;
+      }
+      @keyframes sp {
+        from {
+          transform: rotate(-14deg);
+        }
+        50% {
+          transform: rotate(14deg);
+        }
+        to {
+          transform: rotate(-14deg);
+        }
+      }
+      .rp {
+        animation: rp 2.4s ease-out infinite;
+        transform-origin: center;
+        transform-box: fill-box;
+      }
+      .rp2 {
+        animation-delay: 1.2s;
+      }
+      @keyframes rp {
+        from {
+          transform: scale(0.4);
+          opacity: 0.9;
+        }
+        to {
+          transform: scale(1.4);
+          opacity: 0;
+        }
+      }
+      .fin {
+        background: linear-gradient(135deg, var(--or2), var(--or) 60%, #f08a3e);
+        color: #fff;
+        text-align: center;
+        overflow: hidden;
+      }
+      .fin h2 {
+        color: #fff;
+        font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+        max-width: 760px;
+        margin: 0 auto 16px;
+      }
+      .fin p {
+        max-width: 540px;
+        margin: 0 auto 30px;
+        opacity: 0.92;
+      }
+      .fin .cta {
+        justify-content: center;
+      }
+      .abg {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+      footer {
+        background: #2b1a0e;
+        color: #e8cdb0;
+        padding: 60px 0 28px;
+      }
+      .ft {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr 1fr;
+        gap: 40px;
+        padding-bottom: 36px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      footer img {
+        height: 56px;
+        width: auto;
+        border-radius: 8px;
+        margin-bottom: 14px;
+      }
+      footer h4 {
+        color: #fff;
+        margin-bottom: 12px;
+        font-family: var(--serif);
+      }
+      footer li {
+        list-style: none;
+        margin-bottom: 8px;
+        font-size: 0.92rem;
+      }
+      footer a:hover {
+        color: #f5a870;
+      }
+      .copy {
+        padding-top: 22px;
+        font-size: 0.82rem;
+        opacity: 0.75;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .rv {
+        opacity: 0;
+        transform: translateY(34px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+        transition-delay: var(--d, 0s);
+      }
+      .rv.in {
+        opacity: 1;
+        transform: none;
+      }
+      @media (max-width: 1020px) {
+        .cats {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .gal {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .panel {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 860px) {
+        .hero .wrap,
+        .abg {
+          grid-template-columns: 1fr;
+        }
+        .st {
+          grid-template-columns: 1fr;
+        }
+        .ft {
+          grid-template-columns: 1fr;
+        }
+        .burger {
+          display: block;
+        }
+        .links {
+          position: absolute;
+          top: 76px;
+          left: 0;
+          right: 0;
+          background: var(--cream);
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          padding: 8px 4% 20px;
+          border-bottom: 1px solid var(--cream2);
+          box-shadow: 0 14px 24px rgba(74, 44, 23, 0.12);
+          display: none;
+        }
+        .links.open {
+          display: flex;
+        }
+        .links a.l {
+          padding: 14px 4px;
+          border-bottom: 1px solid var(--cream2);
+        }
+        .links .btn {
+          justify-content: center;
+          margin-top: 14px;
+        }
+      }
+      @media (max-width: 620px) {
+        .sec {
+          padding: 62px 0;
+        }
+        .cats,
+        .gal {
+          grid-template-columns: 1fr;
+        }
+        .panel .tx,
+        .panel .vis {
+          padding: 24px;
+        }
+        .logo img {
+          height: 42px;
+        }
+        .nav {
+          height: 68px;
+        }
+        .links {
+          top: 68px;
+        }
+        .vid .pb {
+          width: 72px;
+          height: 72px;
+          margin: -36px 0 0 -36px;
+        }
+        .vid .cap2 {
+          font-size: 1.05rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *:before,
+        *:after {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+        .rv {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="top">
+      <div class="wrap nav">
+        <a class="logo" href="#home" aria-label="Spice Drop home"
+          ><img
+            id="lg"
+            src="https://s3.ap-south-1.amazonaws.com/pradeep.ai-dev/company_logo/spice_drop.jpg"
+            alt="Spice Drop logo"
+            height="52"
+        /></a>
+        <button
+          class="burger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="nv"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="links" id="nv" aria-label="Main navigation">
+          <a class="l on" href="#home">Home</a><a class="l" href="#faqs">FAQs</a
+          ><a class="l" href="#videos">Videos</a
+          ><a class="l" href="#about">About Spice Drop</a>
+          <a
+            class="btn p"
+            href="https://spicedrop.co.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Explore Spice Drop</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div
+          class="blob"
+          style="
+            width: 300px;
+            height: 300px;
+            background: #f5a870;
+            top: -60px;
+            right: 30%;
+          "
+        ></div>
+        <svg
+          class="leaf"
+          style="left: 2%; top: 18%"
+          width="70"
+          height="70"
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+        >
+          <path d="M8 56C8 28 28 8 56 8c0 28-20 48-48 48z" fill="#3F6B3A" />
+          <path d="M8 56 40 24" stroke="#DDE8D3" stroke-width="2" />
+        </svg>
+        <svg
+          class="leaf"
+          style="right: 3%; bottom: 8%; animation-delay: -4s"
+          width="54"
+          height="54"
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+        >
+          <path d="M8 56C8 28 28 8 56 8c0 28-20 48-48 48z" fill="#E8641B" />
+        </svg>
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Video Learning Portal</span>
+            <h1>Discover the World of <em>Spice Drop</em></h1>
+            <p class="lead">
+              Everything you want to know about Spice Drop, its natural
+              extracts, products and everyday uses – explained through simple
+              answers and videos.
+            </p>
+            <div class="cta">
+              <a class="btn p" href="#faqs">Explore FAQs</a
+              ><a class="btn o" href="#videos">Watch Videos</a>
+            </div>
+            <div class="pills">
+              <span>Made from real spices</span><span>One drop per portion</span
+              ><span>Squeeze · Drop · Stir</span>
+            </div>
+          </div>
+          <div class="vid pl rv" style="--d: 0.15s" data-k="0" id="hp"></div>
+        </div>
+      </section>
+      <section class="sec" id="categories" aria-labelledby="ct">
+        <div class="wrap">
+          <div class="sec-h rv">
+            <span class="eyebrow">Start here</span>
+            <h2 id="ct">Explore FAQ Categories</h2>
+            <p>
+              Pick a topic to see a clear answer, helpful visuals and related
+              videos.
+            </p>
+          </div>
+          <div
+            class="cats"
+            role="tablist"
+            aria-label="FAQ categories"
+            id="cats"
+          ></div>
+        </div>
+      </section>
+      <section class="sec faq" id="faqs" aria-labelledby="ft">
+        <div class="wrap">
+          <div class="sec-h rv">
+            <span class="eyebrow">Your answers</span>
+            <h2 id="ft">Interactive FAQ</h2>
+          </div>
+          <div
+            class="panel rv"
+            id="panel"
+            role="tabpanel"
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+      <section class="sec" id="videos" aria-labelledby="vt">
+        <div class="wrap">
+          <div class="sec-h rv">
+            <span class="eyebrow">Watch &amp; learn</span>
+            <h2 id="vt">Video Learning Gallery</h2>
+            <p>
+              Click any thumbnail to watch right here on this page. Use Close to
+              return to the thumbnails.
+            </p>
+          </div>
+          <div class="gal" id="gal"></div>
+          <div class="more rv">
+            <a
+              class="btn p"
+              href="https://www.youtube.com/@spicedrop7471"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View More Videos</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="sec steps" id="how" aria-labelledby="ht">
+        <div
+          class="blob"
+          style="
+            width: 340px;
+            height: 340px;
+            background: #e8641b;
+            bottom: -120px;
+            left: -80px;
+            opacity: 0.25;
+          "
+        ></div>
+        <div class="wrap" style="position: relative">
+          <div class="sec-h rv">
+            <span class="eyebrow">The simple method</span>
+            <h2 id="ht">Squeeze, Drop &amp; Stir</h2>
+            <p>
+              Three easy steps to bring real spice flavour to your cup, pot or
+              bowl.
+            </p>
+          </div>
+          <div class="st">
+            <article class="s rv">
+              <span class="no">01</span>
+              <img
+                class="step-photo"
+                src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="A close-up of whole spices and spice powders"
+              />
+              <h3><b>S</b>QUEEZE</h3>
+              <p>
+                Hold the bottle and gently squeeze the dropper tip to release
+                one drop.
+              </p>
+            </article>
+            <article class="s rv" style="--d: 0.15s">
+              <span class="no">02</span>
+              <img
+                class="step-photo"
+                src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="A freshly prepared cup of tea"
+              />
+              <h3><b>D</b>ROP</h3>
+              <p>
+                Drop directly into your cup, pot or bowl – one drop per portion
+                is all you need.
+              </p>
+            </article>
+            <article class="s rv" style="--d: 0.3s">
+              <span class="no">03</span>
+              <img
+                class="step-photo"
+                src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="A warm, natural home kitchen ready for cooking"
+              />
+              <h3><b>S</b>TIR</h3>
+              <p>
+                Give it a quick stir and enjoy consistent flavour in every sip.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="sec" id="about" aria-labelledby="ab">
+        <div class="wrap abg">
+          <div class="rv">
+            <span class="eyebrow">About Spice Drop</span>
+            <h2 id="ab" style="font-size: clamp(1.8rem, 3.6vw, 2.6rem)">
+              Natural spice extracts from Kochi, Kerala
+            </h2>
+            <p style="margin: 16px 0 22px; color: var(--brown2)">
+              Spice Drop is made by Universal Oleoresins, with over 45 years of
+              expertise in natural spice extracts. It brings the flavour and
+              aroma of real spices, herbs and botanicals into an easy liquid
+              format.
+            </p>
+            <a
+              class="btn o"
+              href="https://spicedrop.co.in/pages/about"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Read Our Story</a
+            >
+          </div>
+          <div
+            class="rv"
+            style="
+              --d: 0.15s;
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 14px;
+            "
+          >
+            <div class="cat" style="cursor: default">
+              <h3 style="font-size: 1.7rem; color: var(--or)">45+</h3>
+              <p>Years of expertise</p>
+            </div>
+            <div class="cat" style="cursor: default">
+              <h3 style="font-size: 1.7rem; color: var(--green)">1 drop</h3>
+              <p>Per portion, as a guide</p>
+            </div>
+            <div class="cat" style="cursor: default">
+              <h3 style="font-size: 1.7rem; color: var(--green)">2 years</h3>
+              <p>Shelf life, no refrigeration</p>
+            </div>
+            <div class="cat" style="cursor: default">
+              <h3 style="font-size: 1.7rem; color: var(--or)">Real</h3>
+              <p>Spices, herbs &amp; botanicals</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sec fin" aria-labelledby="fh">
+        <svg
+          class="leaf"
+          style="left: 6%; top: 20%"
+          width="80"
+          height="80"
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+        >
+          <path d="M8 56C8 28 28 8 56 8c0 28-20 48-48 48z" fill="#fff" />
+        </svg>
+        <svg
+          class="leaf"
+          style="right: 7%; bottom: 15%; animation-delay: -3s"
+          width="60"
+          height="60"
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+        >
+          <path d="M8 56C8 28 28 8 56 8c0 28-20 48-48 48z" fill="#3F6B3A" />
+        </svg>
+        <div class="wrap rv">
+          <h2 id="fh">Ready to Explore the World of Spice Drop?</h2>
+          <p>
+            Browse the full range of natural extracts and find recipe ideas for
+            every kitchen.
+          </p>
+          <div class="cta">
+            <a
+              class="btn w"
+              href="https://spicedrop.co.in/collections/all"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Explore Products</a
+            ><a
+              class="btn ow"
+              href="https://spicedrop.co.in/blogs/recipes"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Discover Recipes</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="ft">
+          <div>
+            <img
+              id="lg2"
+              src="https://s3.ap-south-1.amazonaws.com/pradeep.ai-dev/company_logo/spice_drop.jpg"
+              alt="Spice Drop logo"
+              height="56"
+            />
+            <p style="max-width: 340px">
+              Your secret ingredient. Real spice extract in a single drop.
+            </p>
+          </div>
+          <div>
+            <h4>FAQ Navigation</h4>
+            <ul id="fl"></ul>
+          </div>
+          <div>
+            <h4>Official Links</h4>
+            <ul>
+              <li>
+                <a
+                  href="https://spicedrop.co.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >spicedrop.co.in</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/@spicedrop7471"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >YouTube Channel</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/spicedropindia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="copy">
+          <span
+            >An unofficial FAQ guide. Product details are from
+            spicedrop.co.in.</span
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      /* ---- EDIT HERE: one array drives the hero, gallery and FAQ videos. Leave id "" to show a grey placeholder. ---- */
+      var CARDS = [
+        {
+          id: "LtolRHh08DM",
+          title: "What is Spice Drop?",
+          category: "Getting started",
+          description:
+            "An introduction to Spice Drop 100% natural spice extracts.",
+        },
+        {
+          id: "keZwWVpbvQ0",
+          title: "Squeeze, Drop & Stir",
+          category: "How to use",
+          description:
+            "How to use Spice Drop liquid extracts in three easy steps.",
+        },
+        {
+          id: "JENGH4d6ahc",
+          title: "Chai with Spice Drop",
+          category: "Tea & beverages",
+          description: "Making masala chai with Spice Drop natural extracts.",
+        },
+        {
+          id: "7tG98VfD2rg",
+          title: "Everyday cooking ideas",
+          category: "Cooking",
+          description:
+            "Different dishes, one effortless way to bring out the flavour.",
+        },
+        {
+          id: "xktfUkQECuk",
+          title: "Product guide",
+          category: "Product guide",
+          description: "A look at the Spice Drop range of natural extracts.",
+        },
+      ];
+      (function () {
+        var SITE = "https://spicedrop.co.in/";
+        var $ = function (s) {
+          return document.querySelector(s);
+        };
+        var CH = "https://www.youtube.com/@spicedrop7471",
+          YI = "https://img.youtube.com/vi/";
+        var KEYS = [
+          [0, 4],
+          [1, 0],
+          [4, 1],
+          [2, 3],
+          [4, 1],
+        ]; /* FAQ -> CARDS index */
+        function esc(s) {
+          return String(s)
+            .replace(/&/g, "&amp;")
+            .replace(/"/g, "&quot;")
+            .replace(/</g, "&lt;");
+        }
+        function mount(el, k) {
+          var c = CARDS[k];
+          el.dataset.k = k;
+          el.classList.remove("playing", "ph", "ld");
+          var tag = '<span class="tag">' + esc(c.category) + "</span>";
+          if (!c.id) {
+            el.classList.add("ph");
+            el.innerHTML =
+              tag + '<span class="phT">' + esc(c.title) + "</span>";
+            return;
+          }
+          el.innerHTML =
+            '<img loading="lazy" referrerpolicy="no-referrer" src="' +
+            YI +
+            c.id +
+            '/maxresdefault.jpg" data-s="0" alt="' +
+            esc(c.title) +
+            " video thumbnail\" onload=\"if(this.naturalWidth>120)this.parentNode.classList.add('ld');else this.onerror()\" onerror=\"if(this.dataset.s==='0'){this.dataset.s='1';this.src='" +
+            YI +
+            c.id +
+            "/hqdefault.jpg'}else{this.parentNode.classList.add('ld');this.remove()}\"><span class=\"glare\"></span>" +
+            tag +
+            '<button class="pb" type="button" aria-label="Play video: ' +
+            esc(c.title) +
+            '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l15-8.5z"/></svg></button><span class="cap2">' +
+            esc(c.title) +
+            "</span>";
+        }
+        function stopAll() {
+          document.querySelectorAll(".pl.playing").forEach(function (el) {
+            mount(el, el.dataset.k);
+          });
+        }
+        function play(el) {
+          stopAll();
+          var k = el.dataset.k,
+            c = CARDS[k];
+          el.classList.add("playing");
+          el.innerHTML =
+            '<iframe title="' +
+            esc(c.title) +
+            '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><button class="xb" type="button" aria-label="Close video">&times; Close</button>';
+          var f = el.querySelector("iframe"),
+            ok = false;
+          f.onload = function () {
+            ok = true;
+          };
+          f.src =
+            "https://www.youtube.com/embed/" +
+            c.id +
+            "?autoplay=1&rel=0&playsinline=1";
+          setTimeout(function () {
+            if (
+              !ok &&
+              el.classList.contains("playing") &&
+              el.dataset.k === k &&
+              !el.querySelector(".fb")
+            ) {
+              el.insertAdjacentHTML(
+                "beforeend",
+                '<div class="fb">This video could not load here. <a href="' +
+                  CH +
+                  '" target="_blank" rel="noopener noreferrer">Visit the official Spice Drop channel</a></div>',
+              );
+            }
+          }, 8000);
+        }
+        document.addEventListener("click", function (e) {
+          var x = e.target.closest(".xb");
+          if (x) {
+            var q0 = x.closest(".pl");
+            mount(q0, q0.dataset.k);
+            return;
+          }
+          var r = e.target.closest("[data-k]:not(.pl)");
+          if (r) {
+            var pp = $("#pp");
+            mount(pp, r.dataset.k);
+            if (CARDS[r.dataset.k].id) play(pp);
+            pp.scrollIntoView({ block: "nearest", behavior: "smooth" });
+            return;
+          }
+          var p = e.target.closest(".pl");
+          if (
+            p &&
+            !p.classList.contains("playing") &&
+            !p.classList.contains("ph") &&
+            p.dataset.k
+          )
+            play(p);
+        });
+        var ico = {
+          leaf: '<path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15z"/><path d="M5 19 14 10"/>',
+          drop: '<path d="M12 3c3 5 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6 6-11z"/>',
+          star: '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.3 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+          cup: '<path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h2a2 2 0 0 1 0 5h-2M8 3v2M12 3v2"/>',
+          box: '<path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/>',
+        };
+        var F = [
+          {
+            nav: "What Is Spice Drop?",
+            ic: "leaf",
+            d: "Meet the brand and its natural extracts.",
+            q: "What is Spice Drop?",
+            a: [
+              "Spice Drop is a concentrated natural extract made from real spices, herbs and botanicals. It gives you the taste and aroma of whole spices in an easy liquid format, so just a few drops can transform a dish or a drink.",
+              "The brand comes from Universal Oleoresins in Kochi, Kerala, which has more than 45 years of experience in natural spice extracts. The range includes Chai Masala, Cardamom, Saffron, Bourbon Vanilla, Turmeric, Tulsi and more.",
+            ],
+            b: [
+              "Made from real spices, herbs and botanicals",
+              "Dropper bottles, around 5 ml for most spice extracts",
+              "Per official information: no added sugar or preservatives",
+            ],
+          },
+          {
+            nav: "How to Use Spice Drop?",
+            ic: "drop",
+            d: "The simple Squeeze, Drop, Stir routine.",
+            q: "How do I use Spice Drop?",
+            a: [
+              "Using Spice Drop takes three easy steps. First, squeeze: hold the bottle and gently squeeze the dropper tip to release one drop. Second, drop: add it directly to your cup, pot or bowl. Third, stir: give it a quick stir and enjoy.",
+              "There is no grinding, straining or soaking, which makes it handy for quick everyday cooking and beverages.",
+            ],
+            b: [
+              "Squeeze the dropper tip gently",
+              "Drop straight into your cup, pot or bowl",
+              "Stir and enjoy consistent flavour",
+            ],
+          },
+          {
+            nav: "What Makes Spice Drop Different?",
+            ic: "star",
+            d: "Liquid extract convenience versus powders.",
+            q: "What makes Spice Drop different?",
+            a: [
+              "Spice Drop is a liquid extract, so it is built for convenience. According to the official site, it delivers the characteristic flavour and aroma of the spice in a cleaner, more consistent way, without grinding, straining or biting into whole spices.",
+              "Compared with whole spices and ground powders, the brand highlights zero prep time, consistent taste, use in cold beverages, no oil tadka needed, a 2-year shelf life, and being travel-friendly. For some traditional recipes, whole spices may still be preferred for texture or appearance.",
+            ],
+            b: [
+              "Zero prep time and no grinding",
+              "Works in cold drinks as well as hot dishes",
+              "2-year shelf life, no refrigeration needed (per official site)",
+            ],
+          },
+          {
+            nav: "Where Can I Use Spice Drop?",
+            ic: "cup",
+            d: "Tea, beverages, cooking and recipes.",
+            q: "Where can I use Spice Drop?",
+            a: [
+              "Spice Drop works in many everyday places: tea and coffee, beverages like lassi or buttermilk, curries, marinades, sauces and desserts. The official range is organised into Tea &amp; Beverages, Cooking &amp; Savouries, Health &amp; Wellness, and Combos.",
+              "Each extract suits different uses. For example, Chai Masala is listed for tea and chocolate, Saffron for sweets and beverages, and Cardamom for tea, sweets and desserts. Check each product page for its recommended uses.",
+            ],
+            b: [
+              "Tea, coffee and other beverages",
+              "Curries, sauces and everyday cooking",
+              "Recipes on the official recipe page",
+            ],
+            link: ["Browse Recipes", SITE + "blogs/recipes"],
+          },
+          {
+            nav: "Product Usage & Storage",
+            ic: "box",
+            d: "Drops per serving and storage guidance.",
+            q: "How much should I use and how should I store it?",
+            a: [
+              "A little goes a long way. The official FAQ says usually 1–2 drops per serving is enough, depending on the recipe and how strong you like the flavour. Start small and adjust to taste. Some recipes, such as saffron or vanilla, use a measured spoon instead, so follow the recipe or product page.",
+              "On storage, the official site states a 2-year shelf life and that no refrigeration is needed. For any other storage instructions, please read the label on your bottle or the product page.",
+            ],
+            b: [
+              "Typical guide: 1–2 drops per serving",
+              "Start small, then adjust to taste",
+              "Shelf life 2 years, no refrigeration (official site)",
+            ],
+            note: "Quantities vary by product and recipe. Always follow the product label.",
+          },
+        ];
+        var cats = $("#cats"),
+          panel = $("#panel");
+        F.forEach(function (f, i) {
+          var b = document.createElement("button");
+          b.className = "cat rv";
+          b.style.setProperty("--d", i * 0.08 + "s");
+          b.setAttribute("role", "tab");
+          b.id = "tab" + i;
+          b.setAttribute("aria-selected", "false");
+          b.innerHTML =
+            '<span class="n">0' +
+            (i + 1) +
+            '</span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">' +
+            ico[f.ic] +
+            "</svg></span><h3>" +
+            f.nav +
+            "</h3><p>" +
+            f.d +
+            "</p>";
+          b.onclick = function () {
+            show(i, true);
+          };
+          cats.appendChild(b);
+          var li = document.createElement("li");
+          li.innerHTML =
+            '<a href="#faqs" data-i="' +
+            i +
+            '">' +
+            f.nav.replace("&", "&amp;") +
+            "</a>";
+          $("#fl").appendChild(li);
+        });
+        $("#fl").addEventListener("click", function (e) {
+          var a = e.target.closest("a[data-i]");
+          if (a) show(+a.dataset.i, false);
+        });
+        function show(i, scroll) {
+          var f = F[i],
+            ks = KEYS[i],
+            link = f.link || ["Learn More", SITE];
+          document.querySelectorAll(".cat[role=tab]").forEach(function (c, k) {
+            c.setAttribute("aria-selected", k === i);
+          });
+          panel.setAttribute("aria-labelledby", "tab" + i);
+          panel.innerHTML =
+            '<div class="tx"><span class="eyebrow">FAQ 0' +
+            (i + 1) +
+            "</span><h3>" +
+            f.q +
+            "</h3>" +
+            f.a
+              .map(function (p) {
+                return "<p>" + p + "</p>";
+              })
+              .join("") +
+            "<ul>" +
+            f.b
+              .map(function (x) {
+                return "<li>" + x + "</li>";
+              })
+              .join("") +
+            "</ul>" +
+            (f.note ? '<p class="note">' + f.note + "</p>" : "") +
+            '<div class="acts"><button class="btn p" type="button" data-k="' +
+            ks[0] +
+            '">&#9654; Watch Video</button><a class="btn o" href="' +
+            link[1] +
+            '" target="_blank" rel="noopener noreferrer">' +
+            link[0] +
+            "</a>" +
+            (f.link
+              ? '<a class="btn o" href="' +
+                SITE +
+                '" target="_blank" rel="noopener noreferrer">Learn More</a>'
+              : "") +
+            '</div></div><div class="vis"><div class="pl" id="pp" style="border-radius:18px;box-shadow:0 10px 26px rgba(74,44,23,.18)"></div><div class="rel"><h4>Related videos</h4>' +
+            ks
+              .map(function (k) {
+                return (
+                  '<button class="rl" type="button" data-k="' +
+                  k +
+                  '"><i></i>' +
+                  esc(CARDS[k].title) +
+                  "</button>"
+                );
+              })
+              .join("") +
+            "</div></div>";
+          mount($("#pp"), ks[0]);
+          panel.classList.remove("swap");
+          void panel.offsetWidth;
+          panel.classList.add("swap", "in");
+          if (scroll) $("#faqs").scrollIntoView({ behavior: "smooth" });
+        }
+        show(0, false);
+        $("#gal").innerHTML = CARDS.map(function (c, i) {
+          return (
+            '<article class="vc rv" style="--d:' +
+            (i % 3) * 0.1 +
+            's"><div class="pl" data-k="' +
+            i +
+            '"></div><div class="bd"><h3>' +
+            esc(c.title) +
+            "</h3><p>" +
+            esc(c.description) +
+            "</p></div></article>"
+          );
+        }).join("");
+        document.querySelectorAll("#gal .pl,#hp").forEach(function (el) {
+          mount(el, el.dataset.k);
+        });
+        ["lg", "lg2"].forEach(function (id) {
+          var im = document.getElementById(id);
+          im.onerror = function () {
+            var w = document.createElement("span");
+            w.className = "wm";
+            w.textContent = "Spice Drop";
+            im.replaceWith(w);
+          };
+        });
+        var bg = $(".burger"),
+          nv = $("#nv");
+        bg.onclick = function () {
+          var o = nv.classList.toggle("open");
+          bg.setAttribute("aria-expanded", o);
+        };
+        nv.addEventListener("click", function (e) {
+          if (e.target.closest("a")) {
+            nv.classList.remove("open");
+            bg.setAttribute("aria-expanded", "false");
+          }
+        });
+        var hd = $("header");
+        addEventListener(
+          "scroll",
+          function () {
+            hd.classList.toggle("sc", scrollY > 10);
+          },
+          { passive: true },
+        );
+        var map = { home: 0, faqs: 1, videos: 2, about: 3 },
+          ls = document.querySelectorAll(".links a.l");
+        var so = new IntersectionObserver(
+          function (es) {
+            es.forEach(function (e) {
+              if (e.isIntersecting) {
+                var k = e.target.id === "categories" ? "faqs" : e.target.id;
+                if (k in map) {
+                  ls.forEach(function (a, i) {
+                    a.classList.toggle("on", i === map[k]);
+                  });
+                }
+              }
+            });
+          },
+          { rootMargin: "-45% 0px -50% 0px" },
+        );
+        ["home", "categories", "faqs", "videos", "about"].forEach(
+          function (id) {
+            so.observe(document.getElementById(id));
+          },
+        );
+        var ro = new IntersectionObserver(
+          function (es) {
+            es.forEach(function (e) {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                ro.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.12 },
+        );
+        document.querySelectorAll(".rv").forEach(function (el) {
+          ro.observe(el);
+        });
+      })();
+    </script>
+  </body>
+</html>
